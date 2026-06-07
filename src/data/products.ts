@@ -1,0 +1,19 @@
+const products = [
+  { id: 1, name: 'Dum Biryani', category: 'Indian', price: 320, description: 'Slow-cooked basmati rice layered with tender spiced meat, saffron, and caramelised onions', veg: false, image: 'https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=800&q=80' },
+  { id: 2, name: 'Butter Chicken', category: 'Indian', price: 290, description: 'Charcoal-roasted chicken simmered in velvety tomato-cream gravy, finished with kasuri methi', veg: false, image: 'https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=800&q=80' },
+  { id: 3, name: 'Paneer Tikka Masala', category: 'Indian', price: 260, description: 'Handmade cottage cheese in smoky tikka sauce with bell peppers and aromatic spices', veg: true, image: 'https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=800&q=80' },
+  { id: 4, name: 'Dal Makhani', category: 'Indian', price: 210, description: 'Black lentils slow-simmered overnight with butter, cream, and whole spices', veg: true, image: 'https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=800&q=80' },
+  { id: 5, name: 'Haleem', category: 'Indian', price: 280, description: 'Slow-cooked mutton and wheat porridge — a Hyderabadi signature', veg: false, image: 'https://images.unsplash.com/photo-1512058564366-18510be2db19?w=800&q=80' },
+  { id: 6, name: 'Wok-Fried Noodles', category: 'Chinese', price: 220, description: 'Hand-pulled noodles tossed in black bean sauce with seasonal vegetables and egg', veg: false, image: 'https://images.unsplash.com/photo-1555126634-323283e090fa?w=800&q=80' },
+  { id: 7, name: 'Manchurian Gravy', category: 'Chinese', price: 230, description: 'Crispy vegetable balls in a tangy, garlicky Indo-Chinese sauce', veg: true, image: 'https://images.unsplash.com/photo-1569050467447-ce54b3bbc37d?w=800&q=80' },
+  { id: 8, name: 'Hot & Sour Soup', category: 'Chinese', price: 140, description: 'Rich broth with mushrooms, tofu, and bamboo shoots, finished with white pepper', veg: true, image: 'https://images.unsplash.com/photo-1547592166-23ac45744acd?w=800&q=80' },
+  { id: 9, name: 'Grilled Chicken Steak', category: 'Continental', price: 380, description: 'Free-range chicken breast with herb butter, roasted vegetables, and peppercorn jus', veg: false, image: 'https://images.unsplash.com/photo-1432139509613-5c4255815697?w=800&q=80' },
+  { id: 10, name: 'Mushroom Risotto', category: 'Continental', price: 310, description: 'Arborio rice with wild mushrooms, truffle oil, aged parmesan, and fresh herbs', veg: true, image: 'https://images.unsplash.com/photo-1476124369491-e7addf5db371?w=800&q=80' },
+  { id: 11, name: 'Bawarchi Special Cake', category: 'Bakery', price: 450, description: 'Multi-layered sponge with Belgian chocolate ganache, fresh berries, and spun sugar', veg: true, image: 'https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=800&q=80' },
+  { id: 12, name: 'Osmania Biscuits', category: 'Bakery', price: 80, description: "Hyderabad's iconic buttery biscuit — crisp outside, melt-in-mouth inside", veg: true, image: 'https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=800&q=80' },
+  { id: 13, name: 'Mawa Croissant', category: 'Bakery', price: 120, description: 'French laminated pastry filled with reduced milk solids and cardamom cream', veg: true, image: 'https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=800&q=80' },
+  { id: 14, name: 'Irani Chai', category: 'Beverages', price: 60, description: 'Strong brewed tea with thick simmered milk — the soul of Hyderabad in a cup', veg: true, image: 'https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=800&q=80' },
+  { id: 15, name: 'Rose Sharbat', category: 'Beverages', price: 90, description: 'Chilled rose cordial with basil seeds, milk foam, and silver leaf', veg: true, image: 'https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=800&q=80' },
+]
+
+export default products
